@@ -1,0 +1,20 @@
+{
+  "name": "pyqtwebengine_qt5",
+  "package": "PyQtWebEngine-Qt5",
+  "version": "1.0.0",
+  "title": "مكتبة pyqtwebengine_qt5 — مكتبة PyQt5 للغة APL للغة APL",
+  "description": "مكتبة PyQt5 للغة APL. كلمات عربية للغة APL تلف حزمة PyQt5.",
+  "entry": "pyqtwebengine_qt5_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyQtWebEngine-Qt5"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyqtwebengine_qt5"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyqtwebengine_qt5"
+}
